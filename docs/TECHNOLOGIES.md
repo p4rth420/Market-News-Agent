@@ -16,7 +16,7 @@ This page lists what the agent is built from and why each piece was chosen. For 
 | Storage | SQLite (Python's built-in `sqlite3`) | Articles, stories, events, ideas, outcomes |
 | Configuration | `python-dotenv` | Reading settings and secrets from `.env` |
 | HTTP | `requests` | Feeds, NSE list, Ollama, Telegram |
-| Delivery | SMTP (`smtplib`, built in), Telegram Bot API | Emailing or messaging the brief |
+| Delivery | SMTP (`smtplib`, built in) | Emailing or messaging the brief |
 | Testing | `pytest` | 39 offline tests with fake model clients |
 | Running it | PowerShell and batch scripts (`run_daily.ps1`, `run.bat`); optional GitHub Actions workflow | One-command manual runs |
 
