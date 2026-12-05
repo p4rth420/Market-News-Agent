@@ -1,0 +1,212 @@
+alias,symbol
+TCS,TCS
+Tata Consultancy,TCS
+Infosys,INFY
+Wipro,WIPRO
+HCL Tech,HCLTECH
+HCLTech,HCLTECH
+Tech Mahindra,TECHM
+Persistent,PERSISTENT
+Coforge,COFORGE
+Mphasis,MPHASIS
+Reliance,RELIANCE
+RIL,RELIANCE
+Jio Financial,JIOFIN
+HDFC Bank,HDFCBANK
+ICICI Bank,ICICIBANK
+SBI,SBIN
+State Bank,SBIN
+Kotak,KOTAKBANK
+Kotak Bank,KOTAKBANK
+Kotak Mahindra Bank,KOTAKBANK
+Axis Bank,AXISBANK
+IndusInd,INDUSINDBK
+IndusInd Bank,INDUSINDBK
+Yes Bank,YESBANK
+Bank of Baroda,BANKBARODA
+BoB,BANKBARODA
+PNB,PNB
+Punjab National Bank,PNB
+Canara Bank,CANBK
+Union Bank,UNIONBANK
+IDFC First,IDFCFIRSTB
+IDFC First Bank,IDFCFIRSTB
+AU Small Finance Bank,AUBANK
+Bandhan Bank,BANDHANBNK
+Bajaj Finance,BAJFINANCE
+Bajaj Finserv,BAJAJFINSV
+Shriram Finance,SHRIRAMFIN
+Cholamandalam,CHOLAFIN
+Muthoot,MUTHOOTFIN
+LIC,LICI
+Life Insurance Corporation,LICI
+LIC Housing,LICHSGFIN
+HDFC Life,HDFCLIFE
+SBI Life,SBILIFE
+ICICI Lombard,ICICIGI
+Star Health,STARHEALTH
+HDFC AMC,HDFCAMC
+PFC,PFC
+Power Finance Corporation,PFC
+REC,RECLTD
+IREDA,IREDA
+HUDCO,HUDCO
+BSE,BSE
+MCX,MCX
+CDSL,CDSL
+Angel One,ANGELONE
+Paytm,PAYTM
+One97,PAYTM
+PolicyBazaar,POLICYBZR
+PB Fintech,POLICYBZR
+L&T,LT
+Larsen,LT
+Larsen and Toubro,LT
+M&M,M&M
+Mahindra,M&M
+Mahindra and Mahindra,M&M
+Maruti,MARUTI
+Maruti Suzuki,MARUTI
+Tata Motors Passenger Vehicles,TMPV
+Tata Motors PV,TMPV
+Jaguar Land Rover,TMPV
+JLR,TMPV
+Tata Motors CV,TMCV
+Tata Motors Commercial Vehicles,TMCV
+Hyundai India,HYUNDAI
+Hyundai Motor India,HYUNDAI
+Bajaj Auto,BAJAJ-AUTO
+Hero MotoCorp,HEROMOTOCO
+Hero Moto,HEROMOTOCO
+Eicher,EICHERMOT
+Royal Enfield,EICHERMOT
+TVS Motor,TVSMOTOR
+Ashok Leyland,ASHOKLEY
+Ola Electric,OLAELEC
+Motherson,MOTHERSON
+Bharat Forge,BHARATFORG
+Bosch,BOSCHLTD
+Exide,EXIDEIND
+Amara Raja,ARE&M
+Airtel,BHARTIARTL
+Bharti Airtel,BHARTIARTL
+Vodafone Idea,IDEA
+Vi,IDEA
+Indus Towers,INDUSTOWER
+Tata Communications,TATACOMM
+HUL,HINDUNILVR
+Hindustan Unilever,HINDUNILVR
+ITC,ITC
+Nestle,NESTLEIND
+Britannia,BRITANNIA
+Dabur,DABUR
+Marico,MARICO
+Godrej Consumer,GODREJCP
+Tata Consumer,TATACONSUM
+Varun Beverages,VBL
+United Spirits,UNITDSPR
+Asian Paints,ASIANPAINT
+Pidilite,PIDILITIND
+Titan,TITAN
+Trent,TRENT
+DMart,DMART
+Avenue Supermarts,DMART
+Zomato,ETERNAL
+Eternal,ETERNAL
+Swiggy,SWIGGY
+Nykaa,NYKAA
+Naukri,NAUKRI
+Info Edge,NAUKRI
+IndiGo,INDIGO
+InterGlobe,INDIGO
+IRCTC,IRCTC
+Indian Hotels,INDHOTEL
+Taj Hotels,INDHOTEL
+Jubilant FoodWorks,JUBLFOOD
+Sun Pharma,SUNPHARMA
+Dr Reddy's,DRREDDY
+Dr Reddys,DRREDDY
+Cipla,CIPLA
+Lupin,LUPIN
+Aurobindo,AUROPHARMA
+Biocon,BIOCON
+Divi's,DIVISLAB
+Divis Labs,DIVISLAB
+Zydus,ZYDUSLIFE
+Torrent Pharma,TORNTPHARM
+Mankind Pharma,MANKIND
+Apollo Hospitals,APOLLOHOSP
+Tata Steel,TATASTEEL
+JSW Steel,JSWSTEEL
+Jindal Steel,JINDALSTEL
+SAIL,SAIL
+Hindalco,HINDALCO
+Vedanta,VEDL
+Coal India,COALINDIA
+NMDC,NMDC
+ONGC,ONGC
+Oil India,OIL
+IOC,IOC
+IOCL,IOC
+Indian Oil,IOC
+BPCL,BPCL
+HPCL,HINDPETRO
+GAIL,GAIL
+Petronet,PETRONET
+IGL,IGL
+MGL,MGL
+NTPC,NTPC
+Power Grid,POWERGRID
+NHPC,NHPC
+SJVN,SJVN
+Tata Power,TATAPOWER
+Adani Power,ADANIPOWER
+JSW Energy,JSWENERGY
+Torrent Power,TORNTPOWER
+Suzlon,SUZLON
+Adani Enterprises,ADANIENT
+Adani Ports,ADANIPORTS
+Adani Green,ADANIGREEN
+Adani Energy Solutions,ADANIENSOL
+UltraTech,ULTRACEMCO
+UltraTech Cement,ULTRACEMCO
+Ambuja,AMBUJACEM
+Ambuja Cements,AMBUJACEM
+ACC,ACC
+Shree Cement,SHREECEM
+Grasim,GRASIM
+DLF,DLF
+Lodha,LODHA
+Macrotech,LODHA
+HAL,HAL
+Hindustan Aeronautics,HAL
+BEL,BEL
+Bharat Electronics,BEL
+BHEL,BHEL
+Mazagon Dock,MAZDOCK
+Cochin Shipyard,COCHINSHIP
+GRSE,GRSE
+Bharat Dynamics,BDL
+BEML,BEML
+Siemens,SIEMENS
+ABB,ABB
+CG Power,CGPOWER
+Havells,HAVELLS
+Dixon,DIXON
+Kaynes,KAYNES
+Voltas,VOLTAS
+RVNL,RVNL
+Rail Vikas Nigam,RVNL
+IRFC,IRFC
+NBCC,NBCC
+Concor,CONCOR
+Container Corporation,CONCOR
+GMR Airports,GMRAIRPORT
+UPL,UPL
+SRF,SRF
+Tata Chemicals,TATACHEM
+Deepak Nitrite,DEEPAKNTR
+MRF,MRF
+Apollo Tyres,APOLLOTYRE
+Balkrishna,BALKRISIND
+Quick Heal,QUICKHEAL
